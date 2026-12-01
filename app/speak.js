@@ -7,26 +7,40 @@ function escHtml(s) {
   return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 }
 
-function pickVoice() {
-  if (!("speechSynthesis" in window)) return null;
-  const voices = window.speechSynthesis.getVoices();
-  return (
-    voices.find((v) => v.lang === "en-US" && /natural|google|samantha|aria|jenny|zira/i.test(v.name)) ||
-    voices.find((v) => v.lang === "en-US") ||
-    voices.find((v) => v.lang && v.lang.startsWith("en")) ||
-    null
-  );
+// Voz: o usuário escolhe em ⚙️ (trilha). Sem escolha, prefere vozes neurais/naturais en-US
+// (Edge: "Microsoft Aria/Jenny Online (Natural)"; Chrome: "Google US English"; Mac/iOS: Samantha).
+const VOICE_KEY = "english-voice:v1";
+function voicePrefs() {
+  try { return JSON.parse(localStorage.getItem(VOICE_KEY)) || {}; } catch { return {}; }
+}
+function saveVoicePrefs(p) { try { localStorage.setItem(VOICE_KEY, JSON.stringify(p)); } catch { /* cheio */ } }
+function enVoices() {
+  if (!("speechSynthesis" in window)) return [];
+  const score = (v) => (/natural|neural|online/i.test(v.name) ? 0 : /google|samantha|aria|jenny|guy|ava|allison/i.test(v.name) ? 1 : 2) + (v.lang === "en-US" ? 0 : 0.5);
+  return window.speechSynthesis.getVoices().filter((v) => v.lang && v.lang.toLowerCase().startsWith("en")).sort((a, b) => score(a) - score(b));
+}
+function pickVoice(alt = 0) {
+  const vs = enVoices();
+  if (!vs.length) return null;
+  const want = voicePrefs().name;
+  const main = vs.find((v) => v.name === want) || vs[0];
+  if (!alt) return main;
+  // vozes diferentes para personagens das histórias (quando o aparelho tiver mais de uma)
+  const others = vs.filter((v) => v !== main && v.lang === main.lang);
+  return others.length ? others[(alt - 1) % others.length] : main;
 }
 
-function speak(text, rate = 1) {
+function speak(text, rate = 1, opts = {}) {
   if (!("speechSynthesis" in window) || !text) return;
   const synth = window.speechSynthesis;
   synth.cancel();
   const u = new SpeechSynthesisUtterance(text);
   u.lang = "en-US";
-  u.rate = Number(rate) || 1;
-  const v = pickVoice();
-  if (v) u.voice = v;
+  u.rate = Math.max(0.4, Math.min(1.6, (Number(rate) || 1) * (voicePrefs().rate || 1)));
+  if (opts.pitch) u.pitch = opts.pitch;
+  const v = pickVoice(opts.alt || 0);
+  if (v) { u.voice = v; u.lang = v.lang; }
+  if (opts.onend) u.onend = opts.onend;
   synth.speak(u);
 }
 
@@ -96,7 +110,7 @@ document.addEventListener(
     if (!b) return;
     e.stopPropagation();
     e.preventDefault();
-    speak(decodeURIComponent(b.dataset.say), b.dataset.rate || 1);
+    speak(decodeURIComponent(b.dataset.say), b.dataset.rate || 1, { alt: Number(b.dataset.alt) || 0, pitch: Number(b.dataset.pitch) || 0 });
   },
   true
 );

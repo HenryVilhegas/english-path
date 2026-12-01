@@ -44,10 +44,13 @@
           <span class="cstat" id="cXp" title="XP total">⭐ 0</span>
           <button class="cstat" id="cGoal" title="Meta diária de XP (clique para mudar)">🎯 0/20</button>
           <button class="cstat" id="cSound" title="Som dos acertos e erros">🔊</button>
+          <button class="cstat" id="cSettings" title="Voz, velocidade e frases reportadas">⚙️</button>
         </div>
         <div class="course-goalbar"><div id="cGoalBar"></div></div>
         <div class="course-actions">
           <button class="btn small" id="cPractice">🏋️ Praticar</button>
+          <button class="btn small review-btn" id="cReview" hidden>🔁 Revisar</button>
+          <button class="btn small talk-btn" id="cTalk">💬 Conversar</button>
           <span class="muted" id="courseProgress"></span>
         </div>
       </div>
@@ -62,6 +65,18 @@
     <section id="view-guide" class="view">
       <button class="back" id="guideBack">← Voltar à trilha</button>
       <div id="guideBody"></div>
+    </section>
+
+    <!-- CONVERSAR: conversas guiadas (talk.js) -->
+    <section id="view-talk" class="view">
+      <button class="back" id="talkBack">← Voltar à trilha</button>
+      <div id="talkBody"></div>
+    </section>
+
+    <!-- AJUSTES DA TRILHA: voz e frases reportadas -->
+    <section id="view-csettings" class="view">
+      <button class="back" id="csBack">← Voltar à trilha</button>
+      <div id="csBody"></div>
     </section>
 
     <!-- LIÇÃO (resumo + botão para o mini-quiz) -->
@@ -324,6 +339,7 @@
   <script src="app.js"></script>
   <script src="path.js"></script>
   <script src="course.js"></script>
+  <script src="talk.js"></script>
   <script src="terminal.js"></script>
   <script src="audio.js"></script>
   <script src="mobilenav.js"></script>

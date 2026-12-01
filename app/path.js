@@ -84,7 +84,7 @@ function pathMarkDone(levelId, secTitle, pct) {
 }
 
 // ---- Tela do mapa ----
-async function openPath() {
+async function legacyOpenPath() { // trilha antiga (substituída por course.js)
   showView("path");
   const box = document.getElementById("pathMap");
   box.innerHTML = "<p class='muted'>Carregando trilha...</p>";

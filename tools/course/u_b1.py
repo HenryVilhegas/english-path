@@ -116,7 +116,7 @@ U("us-text","B1","Mensagens e redes",("us","Texting e Redes"),
   S("lol that's hilarious","kkkk isso é hilário","lol"),
   S("np, happy to help","de nada, fico feliz em ajudar","np","np = no problem."),
   S("btw, did you see the game?","aliás, você viu o jogo?","btw","btw = by the way."),
-  S("ttyl!","falamos depois!","ttyl","ttyl = talk to you later.")],
+  S("gotta go, ttyl!","tenho que ir, falamos depois!","ttyl","ttyl = talk to you later.")],
  [["omw","a caminho"],["idk","não sei"],["tbh","sinceramente"],["brb","já volto"],["btw","aliás"],["ttyl","falamos depois"]],
  ["Mensagem toda em minúsculas e sem ponto final soa mais casual; ponto final pode soar seco."])
 U("tips-pairs","B1","Sons que o brasileiro confunde",("tips","Pares Mínimos (Minimal Pairs)"),

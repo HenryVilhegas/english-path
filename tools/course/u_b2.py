@@ -124,10 +124,10 @@ U("tips-into","B2","Entonação que muda o sentido",("tips","Entonação: Pergun
  [S("You're coming?","Você vem?","coming","Afirmação com entonação subindo vira pergunta (surpresa)."),
   S("You're coming.","Você vem.","You're coming"),
   S("Oh, great.","Ah, ótimo.","great","Dependendo do tom, 'Oh, great' é sarcasmo: 'que maravilha...'."),
-  S("Really?","Sério?","Really"),
+  S("Oh, really?","Ah, é mesmo?","really"),
   S("I didn't say she stole the money.","Eu não disse que ela roubou o dinheiro.","stole","Mudando a palavra acentuada, o sentido muda (eu não disse... / ela não roubou...)."),
   S("Where are you going?","Aonde você vai?","Where","Perguntas com wh- geralmente DESCEM no final."),
   S("Are you okay?","Você está bem?","okay","Perguntas de sim/não geralmente SOBEM no final."),
-  S("Right?","Né?","Right")],
+  S("That was crazy, right?","Aquilo foi loucura, né?","right")],
  [["really?","sério?"],["right?","né?"],["oh, great","ah, ótimo (sarcasmo)"],["are you okay?","você está bem?"],["stole","roubou"],["going","indo"]],
  ["Wh- questions descem; yes/no questions sobem. Use o 🔊 para imitar a melodia."])

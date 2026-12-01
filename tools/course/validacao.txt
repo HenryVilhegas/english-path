@@ -1,0 +1,10 @@
+1153 frases, 46 histórias verificadas
+
+== repetida (reforço): 3
+   us-react-s8 | Fair enough. | também em b1-5
+   tips-pairs-s2 | Where do you live? | também em a1-6
+   c1-3-s6 | I was wondering if you could help me. | também em a2-6
+
+== conversas: 18 cenários, respostas-modelo com alerta: 0
+
+TOTAL de alertas: 3

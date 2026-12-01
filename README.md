@@ -16,15 +16,32 @@ App de estudo de inglês com trilha gamificada (estilo Duolingo), A1 a C1 + ingl
 ## A trilha (estilo Duolingo)
 A tela inicial é um **mapa em caminho** com **46 unidades** (A1 → C1), intercalando gramática com inglês de verdade: gírias, phrasal verbs, idioms, falsos cognatos, mensagens, pronúncia e entonação.
 
-- **Cada unidade** tem 3 lições (reconhecer → construir → produzir), um **🎁 baú** de XP bônus e uma **🏆 revisão da unidade** mais difícil.
+- **Cada unidade** tem 3 lições (reconhecer → construir → produzir), um **🎁 baú** de XP bônus, uma **📖 história** e uma **🏆 revisão da unidade** mais difícil.
 - **Exercícios**: montar a frase com blocos (PT→EN e EN→PT), escutar e montar, **escutar e escrever** (ditado com tolerância a erro de digitação), **ligar pares**, **falar a frase** (microfone, Chrome/Edge; dá para pular por 1 hora), completar a lacuna e múltipla escolha.
-- **Inglês rico**: 368 frases escritas para soar como nativo (ex.: *I ran into an old friend*, *I'm down*, *Let's touch base*), cada uma com **💡 dica de nativo** explicando a nuance, + 377 frases do material antigo. Errou? O exercício volta no fim da lição.
-- **Corações (❤️ 5)**: errar numa lição tira um. Sem corações, faça uma **🏋️ Prática** (com seus erros) para recarregar.
+- **Inglês rico**: 790 frases escritas para soar como nativo (ex.: *I ran into an old friend*, *I'm down*, *Let's touch base*), muitas com **💡 dica de nativo** explicando a nuance, + 363 frases do material antigo (1.153 no total). Errou? O exercício volta no fim da lição.
+- **📖 Histórias** (46, uma por unidade, estilo Duolingo Stories): diálogo com áudio linha a linha, voz/tom diferente por personagem, tradução ao tocar na fala e perguntas de compreensão. Libera depois da lição 2, não gasta corações.
+- **🔁 Revisão espaçada**: unidade concluída volta para revisão em 3, 7, 14, 30 e 60 dias (errou muito? volta amanhã). A unidade fica "rachada" no mapa e aparece o botão **🔁 Revisar** no topo.
+- **Corações (❤️ 5)**: errar numa lição tira um. Sem corações, faça uma **🏋️ Prática** (com seus erros, ou das unidades a revisar) para recarregar.
 - **XP, combo, meta diária (🎯 10/20/30/50 XP) e ofensiva (🔥)**, com tela de comemoração.
-- **📖 Guia** em cada unidade: dicas, frases-chave com áudio, vocabulário e resumo da gramática.
+- **⚙️ Ajustes**: escolha a **voz em inglês** (vozes neurais marcadas com ⭐; no Edge, as "Online (Natural)" são as mais humanas) e a **velocidade**; veja a agenda de revisões.
+- **💬 Conversar** (18 situações reais, A1 → C1: cafeteria, médico, entrevista de segurança, daily, call de incidente, negociar prazo...): o parceiro pergunta com áudio e você responde livre, escrevendo ou pelo microfone. A correção roda no navegador: erros comuns de brasileiros (preposição, tempo verbal, *didn't went*, *have 30 years*, dupla negação, falsos cognatos...), se a resposta tem o que foi pedido (passado, futuro, opinião, pergunta...) e respostas-modelo de nativo com áudio. No fim, um botão copia a conversa para pedir correção completa ao Claude.
+- **🚩 Reportar**: durante a lição/história, marque frase com problema. A lista fica em ⚙️ e pode ser baixada em .txt.
+- **📖 Guia** em cada unidade: dicas, frases-chave com áudio, vocabulário, a história completa e resumo da gramática.
 - **⏩ Pular para cá**: teste com 3 corações que libera as unidades anteriores (para quem já sabe).
 - O progresso da trilha antiga é migrado automaticamente.
-- Conteúdo em `tools/course/u_*.py`; para regenerar `app/data/course.json`: `python tools/course/build.py`.
+
+### Conteúdo e validação
+Conteúdo em `tools/course/` (`u_*.py` unidades, `x_*.py` frases extras + histórias, `talk.py` conversas). Para regenerar e validar:
+
+```
+python tools/course/build.py
+python tools/course/validate.py      # pip install wordfreq (opcional, para checar vocabulário por nível)
+```
+
+O `validate.py` foi montado a partir de duas skills públicas de ensino de inglês:
+- **tw93/waza – English Coaching** (`rules/english.md`): padrões de erro de aprendiz (preposição redundante, artigo errado, gerúndio x infinitivo, concordância, tempo verbal, decalque do português como *have 30 years*, *depend of*, *married with*, *explain me*...).
+- **ECNU-ICALK/AutoSkill – CEFR Level Analysis**: calibração por nível (tamanho da frase, frequência das palavras em A1/A2, estruturas gramaticais que não deveriam aparecer antes do nível).
+Também checa integridade (tradução, palavra-chave da lacuna, duplicatas, histórias). Resultado atual em `tools/course/validacao.txt`.
 
 Os módulos antigos (Estudar, Flashcards, Quiz, Escrever, Escutar e falar, Simulado, Teste de Nível) continuam em **Praticar** e **Mais**.
 

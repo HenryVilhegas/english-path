@@ -880,4 +880,6 @@ bindEvents();
 renderLevelNav();
 // Pré-carrega o módulo A1 em segundo plano (para "Praticar" já ter dados),
 // mas a tela inicial é a Trilha, não a Home de um módulo específico.
-selectLevel("a1").then(() => { showView("path"); if (typeof openPath === "function") openPath(); });
+// Espera todos os scripts (course.js) carregarem antes de abrir a trilha.
+const _domReady = new Promise((r) => (document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", r) : r()));
+Promise.all([selectLevel("a1"), _domReady]).then(() => { showView("path"); if (typeof openPath === "function") openPath(); });
