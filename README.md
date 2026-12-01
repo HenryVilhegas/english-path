@@ -13,8 +13,20 @@ App de estudo de inglês com trilha gamificada (estilo Duolingo), A1 a C1 + ingl
 - **Instalar no Android (Chrome)**: abra o link, toque nos três pontinhos → "Adicionar à tela inicial" ou "Instalar app".
 - **Rodar localmente**: dê dois cliques em `iniciar.bat` e acesse `http://localhost:8007` (requer Python instalado).
 
-## A trilha
-Uma sequência de lições, uma por tópico gramatical, de A1 a C1. Cada lição libera a próxima só depois de um mini-quiz com 80% ou mais de acerto. XP e sequência de dias (streak) ficam salvos no dispositivo. Os módulos **🗽 Inglês de Rua**, **🔀 Phrasal Verbs e Idioms** e **💡 Dicas para Imersão** não entram na trilha obrigatória — ficam livres, acessíveis pelo menu "Mais".
+## A trilha (estilo Duolingo)
+A tela inicial é um **mapa em caminho** com **46 unidades** (A1 → C1), intercalando gramática com inglês de verdade: gírias, phrasal verbs, idioms, falsos cognatos, mensagens, pronúncia e entonação.
+
+- **Cada unidade** tem 3 lições (reconhecer → construir → produzir), um **🎁 baú** de XP bônus e uma **🏆 revisão da unidade** mais difícil.
+- **Exercícios**: montar a frase com blocos (PT→EN e EN→PT), escutar e montar, **escutar e escrever** (ditado com tolerância a erro de digitação), **ligar pares**, **falar a frase** (microfone, Chrome/Edge; dá para pular por 1 hora), completar a lacuna e múltipla escolha.
+- **Inglês rico**: 368 frases escritas para soar como nativo (ex.: *I ran into an old friend*, *I'm down*, *Let's touch base*), cada uma com **💡 dica de nativo** explicando a nuance, + 377 frases do material antigo. Errou? O exercício volta no fim da lição.
+- **Corações (❤️ 5)**: errar numa lição tira um. Sem corações, faça uma **🏋️ Prática** (com seus erros) para recarregar.
+- **XP, combo, meta diária (🎯 10/20/30/50 XP) e ofensiva (🔥)**, com tela de comemoração.
+- **📖 Guia** em cada unidade: dicas, frases-chave com áudio, vocabulário e resumo da gramática.
+- **⏩ Pular para cá**: teste com 3 corações que libera as unidades anteriores (para quem já sabe).
+- O progresso da trilha antiga é migrado automaticamente.
+- Conteúdo em `tools/course/u_*.py`; para regenerar `app/data/course.json`: `python tools/course/build.py`.
+
+Os módulos antigos (Estudar, Flashcards, Quiz, Escrever, Escutar e falar, Simulado, Teste de Nível) continuam em **Praticar** e **Mais**.
 
 ## Módulos
 - **0 · Teste de Nível**: quiz por seção. Seu nível é a maior seção com 75% ou mais de acertos.

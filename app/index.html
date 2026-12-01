@@ -16,6 +16,7 @@
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="terminal.css" />
   <link rel="stylesheet" href="path.css" />
+  <link rel="stylesheet" href="course.css" />
 </head>
 <body>
   <header class="topbar">
@@ -34,22 +35,33 @@
   </header>
 
   <main>
-    <!-- TRILHA (mapa de lições) -->
+    <!-- TRILHA estilo Duolingo (course.js) -->
     <section id="view-path" class="view">
-      <div class="level-head">
-        <h2>🗺️ Trilha A1 → C1</h2>
-        <p class="muted">Complete as lições em ordem. Cada uma libera a próxima.</p>
+      <div class="course-top">
+        <div class="course-stats">
+          <span class="cstat" id="cHearts" title="Corações: errar numa lição tira um. Pratique para recarregar.">❤️ 5</span>
+          <span class="cstat" id="cStreak" title="Ofensiva: dias seguidos com pelo menos uma lição.">🔥 0</span>
+          <span class="cstat" id="cXp" title="XP total">⭐ 0</span>
+          <button class="cstat" id="cGoal" title="Meta diária de XP (clique para mudar)">🎯 0/20</button>
+          <button class="cstat" id="cSound" title="Som dos acertos e erros">🔊</button>
+        </div>
+        <div class="course-goalbar"><div id="cGoalBar"></div></div>
+        <div class="course-actions">
+          <button class="btn small" id="cPractice">🏋️ Praticar</button>
+          <span class="muted" id="courseProgress"></span>
+        </div>
       </div>
-      <div class="path-stats-row">
-        <span id="pathXp">⭐ 0 XP</span>
-        <span id="pathStreak">🔥 0 dias</span>
-      </div>
-      <div class="progress-row">
-        <span id="pathProgressText">0/0 lições concluídas</span>
-      </div>
-      <div class="bar"><div id="pathProgressBar" class="bar-fill"></div></div>
-      <div id="pathMap" class="path-map"></div>
-      <p class="kbd-hint">Os módulos extras (Inglês de Rua, Phrasal Verbs, Dicas) ficam em "Mais", sem precisar seguir a ordem.</p>
+      <div id="courseMap" class="course-map"></div>
+    </section>
+
+    <!-- LIÇÃO estilo Duolingo -->
+    <section id="view-cl" class="view"><div id="clBody"></div></section>
+    <section id="view-clend" class="view"><div id="clEndBody"></div></section>
+
+    <!-- GUIA DA UNIDADE -->
+    <section id="view-guide" class="view">
+      <button class="back" id="guideBack">← Voltar à trilha</button>
+      <div id="guideBody"></div>
     </section>
 
     <!-- LIÇÃO (resumo + botão para o mini-quiz) -->
@@ -311,6 +323,7 @@
   <script src="speak.js"></script>
   <script src="app.js"></script>
   <script src="path.js"></script>
+  <script src="course.js"></script>
   <script src="terminal.js"></script>
   <script src="audio.js"></script>
   <script src="mobilenav.js"></script>
