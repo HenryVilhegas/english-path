@@ -1,5 +1,6 @@
 # English Path
 
+[![CI](https://github.com/HenryVilhegas/english-path/actions/workflows/ci.yml/badge.svg)](https://github.com/HenryVilhegas/english-path/actions/workflows/ci.yml)
 [![Deploy to GitHub Pages](https://github.com/HenryVilhegas/english-path/actions/workflows/pages.yml/badge.svg)](https://github.com/HenryVilhegas/english-path/actions/workflows/pages.yml)
 [![CodeQL](https://github.com/HenryVilhegas/english-path/actions/workflows/codeql.yml/badge.svg)](https://github.com/HenryVilhegas/english-path/actions/workflows/codeql.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -13,22 +14,20 @@ App de estudo de inglês com trilha gamificada (estilo Duolingo), A1 a C1 + ingl
 - **Instalar no Android (Chrome)**: abra o link, toque nos três pontinhos → "Adicionar à tela inicial" ou "Instalar app".
 - **Rodar localmente**: dê dois cliques em `iniciar.bat` e acesse `http://localhost:8007` (requer Python instalado).
 
-## A trilha (estilo Duolingo)
-A tela inicial é um **mapa em caminho** com **46 unidades** (A1 → C1), intercalando gramática com inglês de verdade: gírias, phrasal verbs, idioms, falsos cognatos, mensagens, pronúncia e entonação.
+## A trilha
+A tela inicial é uma **rota**: 46 unidades (A1 → C1) como saídas de rodovia, intercalando gramática com inglês de verdade (gírias, phrasal verbs, idioms, falsos cognatos, mensagens, pronúncia e entonação). Cada unidade tem as paradas:
 
-- **Cada unidade** tem 3 lições (reconhecer → construir → produzir), um **🎁 baú** de XP bônus, uma **📖 história** e uma **🏆 revisão da unidade** mais difícil.
-- **Exercícios**: montar a frase com blocos (PT→EN e EN→PT), escutar e montar, **escutar e escrever** (ditado com tolerância a erro de digitação), **ligar pares**, **falar a frase** (microfone, Chrome/Edge; dá para pular por 1 hora), completar a lacuna e múltipla escolha.
-- **Inglês rico**: 790 frases escritas para soar como nativo (ex.: *I ran into an old friend*, *I'm down*, *Let's touch base*), muitas com **💡 dica de nativo** explicando a nuance, + 363 frases do material antigo (1.153 no total). Errou? O exercício volta no fim da lição.
-- **📖 Histórias** (46, uma por unidade, estilo Duolingo Stories): diálogo com áudio linha a linha, voz/tom diferente por personagem, tradução ao tocar na fala e perguntas de compreensão. Libera depois da lição 2, não gasta corações.
-- **🔁 Revisão espaçada**: unidade concluída volta para revisão em 3, 7, 14, 30 e 60 dias (errou muito? volta amanhã). A unidade fica "rachada" no mapa e aparece o botão **🔁 Revisar** no topo.
-- **Corações (❤️ 5)**: errar numa lição tira um. Sem corações, faça uma **🏋️ Prática** (com seus erros, ou das unidades a revisar) para recarregar.
-- **XP, combo, meta diária (🎯 10/20/30/50 XP) e ofensiva (🔥)**, com tela de comemoração.
-- **⚙️ Ajustes**: escolha a **voz em inglês** (vozes neurais marcadas com ⭐; no Edge, as "Online (Natural)" são as mais humanas) e a **velocidade**; veja a agenda de revisões.
-- **💬 Conversar** (18 situações reais, A1 → C1: cafeteria, médico, entrevista de segurança, daily, call de incidente, negociar prazo...): o parceiro pergunta com áudio e você responde livre, escrevendo ou pelo microfone. A correção roda no navegador: erros comuns de brasileiros (preposição, tempo verbal, *didn't went*, *have 30 years*, dupla negação, falsos cognatos...), se a resposta tem o que foi pedido (passado, futuro, opinião, pergunta...) e respostas-modelo de nativo com áudio. No fim, um botão copia a conversa para pedir correção completa ao Claude.
-- **🚩 Reportar**: durante a lição/história, marque frase com problema. A lista fica em ⚙️ e pode ser baixada em .txt.
-- **📖 Guia** em cada unidade: dicas, frases-chave com áudio, vocabulário, a história completa e resumo da gramática.
-- **⏩ Pular para cá**: teste com 3 corações que libera as unidades anteriores (para quem já sabe).
-- O progresso da trilha antiga é migrado automaticamente.
+**Mini-aula → Lição 1 (reconhecer) → Lição 2 (construir) → Baú → História → Lição 3 (produzir) → Revisão da unidade**
+
+- **Mini-aula**: 2 a 4 cartões que ensinam a regra e as expressões com exemplos e "errado x certo", antes de cobrar.
+- **Toque na palavra**: qualquer palavra em inglês (exercícios, histórias, guia, conversas) abre o verbete: significado, classe, pronúncia IPA e "como se lê", relação com a forma base ("went = passado de go") e armadilhas de brasileiro (falsos cognatos, preposições). 1.185 verbetes, funcionam offline.
+- **9 tipos de exercício**: montar frase (PT→EN e EN→PT), escutar e montar, escutar e escrever, ligar pares, falar (microfone), completar, escolher o significado e múltipla escolha.
+- **Explicação do erro**: além da resposta certa, o motivo: ordem, artigo, preposição, forma do verbo, auxiliar, sujeito, grafia. O exercício volta no fim da lição.
+- **Histórias** (46) com áudio por personagem, tradução sob demanda e perguntas de compreensão.
+- **Conversar** (18 situações reais): resposta livre, escrita ou falada, com correção de erros comuns e respostas-modelo de nativo.
+- **Caderno de vocabulário**: as palavras que você já viu, com status (nova, aprendendo, dominada), busca e revisão das mais fracas.
+- **Revisão espaçada** das unidades (3, 7, 14, 30 e 60 dias), **corações**, **XP**, **meta diária** e **ofensiva**.
+- **Ajustes**: escolha da voz em inglês (vozes neurais marcadas) e velocidade; frases reportadas (🚩) exportáveis.
 
 ### Conteúdo e validação
 Conteúdo em `tools/course/` (`u_*.py` unidades, `x_*.py` frases extras + histórias, `talk.py` conversas). Para regenerar e validar:
@@ -69,10 +68,17 @@ O `topic` de cada card ou questão deve ser igual ao título de uma seção do `
 Bancos extras opcionais, carregados automaticamente se existirem: `<id>-extra.json` (mais flashcards/questões), `<id>-sections-extra.json` (mais seções de estudo, formato `{study:[...], deep:[...]}`) e `<id>-terminal-extra.json` (mais desafios de escrita).
 Campo opcional `syl` em flashcards e no 3º campo de um item `say` (`"frase | tradução | PRONÚNCIA"`): pronúncia simplificada, sílaba tônica em MAIÚSCULAS.
 
-## Arquitetura
-- HTML, CSS e JavaScript puros. Sem framework, sem build step, sem dependência de pacote (`npm`).
-- Sem backend: todo o progresso (XP, streak, lições concluídas, flashcards dominados) fica no `localStorage` do navegador, no próprio dispositivo. Nada é enviado a servidor algum.
-- Publicado como site estático no GitHub Pages, via GitHub Actions (`.github/workflows/pages.yml`), a partir da pasta `app/`.
+## Arquitetura e qualidade
+- PWA estática (HTML, CSS, JavaScript), sem framework e sem build. A trilha usa módulos ES: `app/js/core` (lógica pura, testada em Node) e `app/js/ui` (telas).
+- Sem backend: o progresso fica no `localStorage` do aparelho. Nada é enviado a servidor algum.
+- Testes no CI a cada push: validação do conteúdo, unitários, ponta a ponta com Playwright (celular e desktop) e acessibilidade com axe-core (WCAG 2.2 AA, tema claro e escuro). O GitHub Pages só publica se tudo passar.
+- Documentação: [ARCHITECTURE.md](ARCHITECTURE.md), decisões em [docs/adr](docs/adr), design em [docs/DESIGN.md](docs/DESIGN.md), como contribuir em [CONTRIBUTING.md](CONTRIBUTING.md), histórico em [CHANGELOG.md](CHANGELOG.md).
+
+### Skills usadas como referência
+- **frontend-design** e **webapp-testing** (repositório oficial `anthropics/skills`): direção visual e testes com Playwright.
+- **senior-architect** e **software-architecture** (`sickn33/antigravity-awesome-skills`): decisões registradas com alternativas, separação de camadas, funções e arquivos curtos.
+- **wcag-audit-patterns**: auditoria de acessibilidade automática (axe-core) + checagens manuais (teclado, foco, `lang`).
+- **English Coaching** (`tw93/waza`) e **CEFR Level Analysis** (`ECNU-ICALK/AutoSkill`): validação do conteúdo de inglês.
 
 ## Segurança
 - Veja [SECURITY.md](SECURITY.md) para a política de divulgação de vulnerabilidades e o modelo de ameaça considerado.

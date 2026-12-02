@@ -1,0 +1,221 @@
+graduate|v|formar-se|"graduate from college".
+grand|n|mil dólares (informal); grandioso|"I paid a grand" = paguei mil.
+grandma|n|vó|
+grandpa|n|vô|
+grandparent|n|avô, avó|"grandparents" = avós.
+grateful|adj|grato|
+great|adj|ótimo|"Great. Just great." com tom seco = ironia.
+grow|v|crescer|"grow up" = crescer (virar adulto).
+guess|v|adivinhar; achar|"I guess" = acho que. "Guess what?" = adivinha!
+guitar|n|violão, guitarra|
+guy|n|cara|"you guys" = vocês.
+gym|n|academia|"go to the gym".
+ha|int|ha|
+hadn't|v|não tinha (had not)|
+hair|n|cabelo|Incontável: my hair is (não "are").
+half|n|metade, meia|"half past two" = duas e meia.
+hall|n|corredor|"down the hall" = no fim do corredor.
+hand|n|mão|"give me a hand" = me dá uma mão.
+hang|v|pendurar|"hang out" = sair junto; "hang in there" = aguenta firme; "hang on" = espera.
+hanging|v|pendurando; saindo junto|
+happen|v|acontecer|
+happy|adj|feliz|
+hard|adj/adv|difícil; duro; muito (esforço)|"work hard" = trabalhar duro. hardly = quase não.
+hardly|adv|quase não|"hardly ever" = quase nunca.
+have|v|ter; tomar/comer|have breakfast, have a shower. Auxiliar do present perfect: I have done.
+haven't|v|não (have not)|
+he|pron|ele|
+he'd|v|ele teria / ele tinha (he would / he had)|
+he's|v|ele é/está; ele tem (he is / he has)|
+headache|n|dor de cabeça|
+heads-up|n|aviso prévio|"Thanks for the heads-up" = valeu pelo aviso.
+hear|v|ouvir|Passado: heard. "Can you hear me?"
+heat|v/n|esquentar; calor|
+heavy|adj|pesado|
+hectic|adj|corrido, agitado|
+hell|n|inferno|Palavrão leve; use com cuidado.
+helmet|n|capacete|
+help|n/v|ajuda; ajudar|
+henry|n|Henry|Nome.
+her|pron|ela, dela|
+here|adv|aqui|"Here you go" = aqui está.
+hey|int|ei, oi|
+hi|int|oi|
+high|adj|alto|
+highly|adv|altamente, muito|"highly recommend" = recomendo muito.
+hilarious|adj|hilário|
+him|pron|ele (objeto)|
+hire|v|contratar|Pronúncia: HAI-er. Alugar carro também é rent.
+his|pron|dele|
+hit|v|bater, atingir|Passado: hit.
+hold|v|segurar, aguardar|"Please hold" / "put on hold" = aguardar na linha.
+home|n/adv|casa, lar|"go home" (sem to); "at home" (em casa).
+homework|n|lição de casa|Incontável.
+honest|adj|honesto, sincero|O h é mudo: ÓN-ist → "an honest".
+honestly|adv|sinceramente|
+hook|v|fisgar|"got hooked" = ficou viciado.
+hop|v|pular|"hop on a call" = entrar numa ligação (informal).
+hospital|n|hospital|
+hot|adj|quente; calor|"It's hot" = está calor.
+hotel|n|hotel|
+hour|n|hora|O h é mudo: "an hour".
+house|n|casa|
+how|adv|como|"How's it going?" = tudo bem?
+how's|v|como está (how is)|
+however|adv|no entanto|
+huge|adj|enorme|
+huh|int|né? hein?|
+hundred|num|cem|"fifteen hundred" = 1.500.
+hungry|adj|com fome|"I'm hungry" (estar, não ter).
+hunting|n|caça|"threat hunting" = busca ativa de ameaças.
+hurry|n/v|pressa; apressar-se|"I'm in a hurry".
+hurt|v|machucar, doer|Passado: hurt.
+hybrid|adj|híbrido|
+i|pron|eu|Sempre maiúsculo: I.
+i'd|v|eu gostaria / eu tinha (I would / I had)|"I'd like" = eu gostaria. "I'd rather" = prefiro.
+i'll|v|eu vou (I will)|Decisão na hora: "I'll call you".
+i'm|v|eu sou/estou (I am)|
+i've|v|eu tenho / já (I have)|"I've been to..." = já fui a...
+ice|n|gelo|
+idea|n|ideia|
+ideal|adj|ideal|
+idk|abbr|sei lá (I don't know)|
+if|conj|se|Depois de if, use presente para o futuro: If it rains, we'll stay.
+immediately|adv|imediatamente|
+in|prep|em, dentro; daqui a|"in ten minutes" = daqui a dez minutos. in May, in 2020, in Brazil.
+in-laws|n|sogros, família do cônjuge|
+inbox|n|caixa de entrada|
+incident|n|incidente|
+included|adj|incluído|
+informed|adj|informado|
+inside|adv|dentro|
+instead|adv|em vez disso|"instead of" + -ing = em vez de.
+intend|v|pretender|"Pretender" é intend; pretend = fingir.
+interested|adj|interessado|interested IN.
+interesting|adj|interessante|
+international|adj|internacional|
+internet|n|internet|
+interview|n|entrevista|
+into|prep|para dentro de|"get into security" = entrar na área de segurança.
+investigate|v|investigar|
+isn't|v|não é/está (is not)|
+isolate|v|isolar|
+isolated|adj|isolado|
+issue|n|problema, questão|Mais neutro que "problem".
+it|pron|ele/ela (coisa), isso|Também sujeito vazio: It's raining, It's late.
+it'll|v|vai (it will)|
+it's|v|é, está (it is / it has)|Diferente de "its" (dele/dela, de coisa).
+jacket|n|jaqueta|
+january|n|janeiro|Meses com maiúscula.
+job|n|emprego, trabalho|
+joining|v|entrando, participando|
+joke|n/v|piada; brincar|"Are you kidding?" = tá brincando?
+just|adv|só; acabou de|"I just got home" = acabei de chegar.
+keep|v|manter, continuar|"keep + -ing" = continuar fazendo. "keep in touch" = manter contato.
+key|n|chave|
+kid|n/v|criança; brincar|"Are you kidding?" = tá brincando?
+kind|n/adj|tipo; gentil|"What kind of...?" = que tipo de...?
+kinda|exp|meio, tipo (kind of)|Informal.
+kitchen|n|cozinha|
+know|v|saber, conhecer|Passado: knew. O k é mudo: nou.
+known|v|conhecido|"I've known him since..."
+lack|n|falta|"lack of communication".
+land|v|pousar|"as soon as I land".
+laptop|n|notebook|
+large|adj|grande|Falso cognato: largo = wide.
+last|adj/v|último; durar|"last week" (sem "in the").
+late|adj/adv|atrasado; tarde|"Sorry I'm late".
+lately|adv|ultimamente|
+later|adv|mais tarde, depois|"See you later".
+latte|n|café com leite (latte)|
+launch|v/n|lançar; lançamento|
+lay|v|demitir (lay off); colocar|"laid off" = demitido por corte.
+learn|v|aprender|
+learning|n|aprendizado|
+leave|v|sair, ir embora; deixar|Passado: left. Pronúncia: liiv (i longo) ≠ live (lív).
+left|n/v|esquerda; saiu|"turn left"; passado de leave.
+leg|n|perna|"Break a leg!" = boa sorte (para apresentações).
+lemme|exp|deixa eu (let me)|Informal.
+lend|v|emprestar (para alguém)|Pegar emprestado = borrow.
+less|adj/adv|menos|
+let|v|deixar, permitir|"Let me know" = me avisa.
+let's|v|vamos (let us)|"Let's go!"
+library|n|biblioteca|Falso cognato: livraria = bookstore.
+lie|n/v|mentira; mentir|
+lifesaver|n|salvação (pessoa que salvou o dia)|"You're a lifesaver!"
+light|n/adj|luz; leve|"turn off the lights".
+like|v/prep|gostar; como|"What's it like?" = como é?
+link|n|link|
+listen|v|escutar|listen TO.
+little|adj|pequeno; pouco|"a little bit" = um pouquinho.
+live|v|morar, viver|Pronúncia: lív (i curto). Adjetivo "ao vivo": laiv.
+living|n|sustento, vida|"What do you do for a living?" = com o que trabalha?
+lock|v|trancar|
+log|n|registro (log)|"logs" = registros de eventos.
+login|n|login|
+lol|abbr|kkk (laughing out loud)|
+long|adj|longo|"Long story short" = resumindo. "as long as" = contanto que.
+look|v|olhar; parecer|"look for" = procurar; "look into" = verificar; "You look tired".
+loop|n|ciclo|"keep me in the loop" = me mantenha informado.
+lose|v|perder|Passado: lost. Pronúncia: luuz. ≠ loose (frouxo).
+loss|n|perda|
+lot|n|muito|"a lot of" = muitos.
+lottery|n|loteria|
+love|v/n|amar, adorar; amor|"Love your shoes!" = amei seu tênis.
+low-risk|adj|de baixo risco|
+lowkey|adv|meio que, discretamente|Gíria.
+lunch|n|almoço|"have lunch".
+m|abbr|m|
+make|v|fazer, criar|make a decision, make sure, make fun of. Passado: made.
+mall|n|shopping|
+malware|n|malware|
+man|n|homem; cara|"Hey man".
+managed|adj|gerenciado|"managed service" = serviço gerenciado.
+many|det|muitos|Com contáveis: many people. Incontáveis: much.
+married|adj|casado|married TO (não "with").
+master|n/v|mestre; mestrado; dominar|"a master's (degree)" = mestrado.
+math|n|matemática|EUA: math; Reino Unido: maths.
+matter|v/n|importar; assunto|"It doesn't matter" = não importa.
+may|v|pode (possibilidade/permissão)|Mais formal que can.
+maybe|adv|talvez|
+me|pron|me, mim|
+mean|v|querer dizer, significar|"What do you mean?" Passado: meant.
+meat|n|carne|
+mediocre|adj|medíocre|
+medium|adj|médio|Tamanho M.
+meet|v|conhecer; encontrar|"Nice to meet you". Passado: met.
+meeting|n|reunião|
+melt|v|derreter|
+mention|v|mencionar|
+menu|n|cardápio|
+mess|n|bagunça|
+message|n|mensagem|
+midnight|n|meia-noite|
+migration|n|migração|
+mile|n|milha (1,6 km)|
+milk|n|leite|
+mind|v/n|importar-se; mente|"Would you mind...?" + -ing = você se importaria de...?
+minute|n|minuto|
+miss|v|perder (ônibus); sentir falta|"I miss you" = sinto sua falta.
+mistake|n|erro|"make a mistake" (não "do").
+model|n|modelo|
+mom|n|mãe (informal)|
+momentum|n|impulso|
+monday|n|segunda-feira|
+money|n|dinheiro|Incontável.
+month|n|mês|
+moon|n|lua|
+more|adj/adv|mais|Nunca com comparativo curto: "more better" ✗.
+morning|n|manhã|"in the morning".
+mostly|adv|principalmente|
+move|v|mudar(-se); mover|"move out" = sair (de casa).
+movie|n|filme|"watch a movie" (assistir = watch).
+moving|v|mudando-se|
+much|adj/adv|muito|Com incontáveis: much money. "Not much" = nada demais.
+muffin|n|muffin, bolinho|
+museum|n|museu|
+music|n|música|
+must|v|dever (obrigação/dedução)|"She must be tired" = ela deve estar cansada.
+mustn't|v|não pode (proibido)|≠ don't have to (não precisa).
+mute|v|silenciar (mutar)|"You're on mute" = você está no mudo.
+my|pron|meu, minha|

@@ -276,7 +276,7 @@ function renderStudy() {
       if (b.h) html += `<h3>${b.h}</h3>`;
       if (b.p) html += `<p>${b.p}</p>`;
       if (b.list) html += "<ul>" + b.list.map((i) => `<li>${i}</li>`).join("") + "</ul>";
-      if (b.svg) html += `<figure class="diagram">${b.svg}</figure>`;
+      if (b.svg) html += `<figure class="diagram" tabindex="0" aria-label="Diagrama (role para os lados se precisar)">${b.svg}</figure>`;
       if (b.say) html += renderSay(b.say);
       if (b.code) {
         // Escapa o código: comandos Linux têm &lt; &gt; &amp; que quebrariam o HTML.

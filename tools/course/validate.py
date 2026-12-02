@@ -84,6 +84,13 @@ def check(course):
             seen.setdefault(key,u["id"])
         for q in u["mcq"]:
             if not (0<=q["a"]<len(q["o"])): rep["integridade"].append((u["id"],q["q"],"mcq resposta inválida",""))
+        for c in u.get("teach") or []:
+            for en,_ in c["ex"]:
+                for rx,cat,fix in PATTERNS:
+                    if re.search(rx,en,re.I): rep["erro"].append((u["id"]+"/aula",en,cat,fix))
+            if c.get("vs") and not any(re.search(rx,c["vs"][1],re.I) for rx,_,_ in PATTERNS):
+                pass
+        if not u.get("teach"): rep["integridade"].append((u["id"],"","sem mini-aula",""))
         st=u.get("story")
         if not st: rep["integridade"].append((u["id"],"","sem história",""))
         else:
@@ -117,3 +124,5 @@ if __name__=="__main__":
         for x in terr: print("  ", " | ".join(x))
         total+=len(terr)
     print("\nTOTAL de alertas:", total)
+    # "repetida (reforço)" é informativo; erro de inglês ou de integridade quebra o build.
+    sys.exit(1 if rep.get("erro") or rep.get("integridade") else 0)

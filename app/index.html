@@ -8,88 +8,84 @@
   <meta http-equiv="X-Content-Type-Options" content="nosniff" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#ee3124" />
+  <meta name="theme-color" content="#0a6a47" />
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" href="icon-192.png" />
   <link rel="apple-touch-icon" href="icon-192.png" />
   <title>English Path · A1 a C1 + inglês americano</title>
+  <link rel="preload" href="fonts/overpass-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/tokens.css" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="terminal.css" />
-  <link rel="stylesheet" href="path.css" />
-  <link rel="stylesheet" href="course.css" />
+  <link rel="stylesheet" href="css/trail.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
   <header class="topbar">
     <div class="brand">
-      <span class="logo">🗣️</span>
+      <span class="brand-mark" aria-hidden="true">EP</span>
       <div class="brand-text">
         <h1>English Path</h1>
-        <p class="subtitle">Do A1 ao C1 + inglês de verdade dos EUA · explicações em PT-BR, frases em inglês com áudio</p>
+        <p class="subtitle">Inglês americano de verdade, do A1 ao C1, explicado em português</p>
       </div>
     </div>
-    <div class="path-stats">
-      <span id="pathXpTop">⭐ 0 XP</span>
+    <div class="path-stats" aria-hidden="true">
+      <span id="pathXpTop">0 XP</span>
       <span id="pathStreakTop">🔥 0</span>
     </div>
     <nav class="levels" id="levelNav"></nav>
   </header>
 
-  <main>
-    <!-- TRILHA estilo Duolingo (course.js) -->
-    <section id="view-path" class="view">
-      <div class="course-top">
-        <div class="course-stats">
-          <span class="cstat" id="cHearts" title="Corações: errar numa lição tira um. Pratique para recarregar.">❤️ 5</span>
-          <span class="cstat" id="cStreak" title="Ofensiva: dias seguidos com pelo menos uma lição.">🔥 0</span>
-          <span class="cstat" id="cXp" title="XP total">⭐ 0</span>
-          <button class="cstat" id="cGoal" title="Meta diária de XP (clique para mudar)">🎯 0/20</button>
-          <button class="cstat" id="cSound" title="Som dos acertos e erros">🔊</button>
-          <button class="cstat" id="cSettings" title="Voz, velocidade e frases reportadas">⚙️</button>
+  <main id="main" tabindex="-1">
+    <!-- TRILHA (js/main.js e js/ui/*) -->
+    <section id="view-path" class="view" aria-labelledby="hudTitle">
+      <h2 id="hudTitle" class="sr-only">Sua trilha</h2>
+      <div class="hud">
+        <div class="hud-stats">
+          <span class="chip" id="cHearts" title="Corações: errar numa lição tira um. Pratique para recarregar.">❤️ 5</span>
+          <span class="chip" id="cStreak" title="Ofensiva: dias seguidos com pelo menos uma atividade.">🔥 0</span>
+          <span class="chip" id="cXp" title="XP total">0 XP</span>
+          <button class="chip goal" id="cGoal" title="Meta diária de XP (toque para mudar)">Meta 0/20</button>
+          <span class="hud-spacer"></span>
+          <button class="chip icon" id="cSound" title="Som dos acertos e erros" aria-label="Som" aria-pressed="true">🔊</button>
+          <button class="chip icon" id="cSettings" title="Voz, velocidade, revisões e frases reportadas" aria-label="Ajustes">⚙️</button>
         </div>
-        <div class="course-goalbar"><div id="cGoalBar"></div></div>
-        <div class="course-actions">
-          <button class="btn small" id="cPractice">🏋️ Praticar</button>
-          <button class="btn small review-btn" id="cReview" hidden>🔁 Revisar</button>
-          <button class="btn small talk-btn" id="cTalk">💬 Conversar</button>
-          <span class="muted" id="courseProgress"></span>
+        <div class="hud-goal" aria-hidden="true"><div id="cGoalBar"></div></div>
+        <div class="hud-actions">
+          <button class="btn ghost" id="cPractice">Praticar</button>
+          <button class="btn strong" id="cReview" hidden>Revisar</button>
+          <button class="btn ghost" id="cTalk">Conversar</button>
+          <button class="btn ghost" id="cWords">Caderno</button>
         </div>
+        <p class="hud-progress muted" id="courseProgress"></p>
       </div>
-      <div id="courseMap" class="course-map"></div>
+      <div id="courseMap" class="route"></div>
     </section>
 
-    <!-- LIÇÃO estilo Duolingo -->
-    <section id="view-cl" class="view"><div id="clBody"></div></section>
-    <section id="view-clend" class="view"><div id="clEndBody"></div></section>
+    <section id="view-cl" class="view lesson-view" aria-live="off"><div id="clBody"></div></section>
+    <section id="view-clend" class="view lesson-view"><div id="clEndBody"></div></section>
 
-    <!-- GUIA DA UNIDADE -->
     <section id="view-guide" class="view">
       <button class="back" id="guideBack">← Voltar à trilha</button>
       <div id="guideBody"></div>
     </section>
 
-    <!-- CONVERSAR: conversas guiadas (talk.js) -->
-    <section id="view-talk" class="view">
+    <section id="view-talk" class="view lesson-view">
       <button class="back" id="talkBack">← Voltar à trilha</button>
       <div id="talkBody"></div>
     </section>
 
-    <!-- AJUSTES DA TRILHA: voz e frases reportadas -->
+    <section id="view-words" class="view">
+      <button class="back" id="wordsBack">← Voltar à trilha</button>
+      <div id="wordsBody"></div>
+    </section>
+
     <section id="view-csettings" class="view">
       <button class="back" id="csBack">← Voltar à trilha</button>
       <div id="csBody"></div>
     </section>
 
-    <!-- LIÇÃO (resumo + botão para o mini-quiz) -->
-    <section id="view-lesson" class="view">
-      <button class="back" id="pathBackBtn" data-back>← Voltar à trilha</button>
-      <div class="level-head">
-        <h2 id="lessonTitle">—</h2>
-      </div>
-      <div id="lessonBody" class="lesson-body"></div>
-      <button class="btn" id="lessonStartQuiz">Fazer o mini-quiz</button>
-    </section>
-
-    <!-- HOME (módulo livre: estudo, flashcards, quiz, simulado...) -->
     <section id="view-home" class="view">
       <div class="level-head">
         <h2 id="levelTitle">—</h2>
@@ -335,13 +331,15 @@
     </div>
   </div>
 
+  <!-- Verbete da palavra tocada (js/ui/wordpop.js) e anúncios para leitor de tela -->
+  <div id="wordPop" class="word-pop" role="dialog" aria-label="Significado da palavra" hidden></div>
+  <div id="srLive" class="sr-only" aria-live="polite"></div>
+
   <script src="speak.js"></script>
   <script src="app.js"></script>
-  <script src="path.js"></script>
-  <script src="course.js"></script>
-  <script src="talk.js"></script>
   <script src="terminal.js"></script>
   <script src="audio.js"></script>
   <script src="mobilenav.js"></script>
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>

@@ -2,6 +2,7 @@
 // 3 destinos: Trilha (mapa de lições), Praticar (home do módulo livre atual),
 // Mais (lista de módulos extras: Teste de Nível, Rua, Phrasal Verbs, Dicas).
 const EXTRA_MODULE_IDS = ["test", "us", "phr", "tips"];
+const PATH_LEVELS = ["a1", "a2", "b1", "b2", "c1"];
 
 function mobNavSetActive(name) {
   document.querySelectorAll(".bottom-nav-btn").forEach((b) => b.classList.toggle("active", b.dataset.nav === name));

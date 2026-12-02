@@ -1,0 +1,160 @@
+nail|v|acertar em cheio|Gíria: "You nailed it!" = mandou muito bem.
+name|n|nome|
+name's|v|o nome é (name is)|"My name's Ana".
+nap|n|cochilo|"take a nap".
+near|prep|perto de|
+need|v|precisar|
+negotiate|v|negociar|
+neighborhood|n|bairro, vizinhança|
+network|n|rede|
+never|adv|nunca|"I've never been..." = nunca fui.
+new|adj|novo|
+next|adj|próximo|"next Friday" (sem on).
+nice|adj|legal, bom|"Nice to meet you".
+night|n|noite|"at night", "last night" (ontem à noite).
+nine|num|nove|
+nineteen|num|dezenove|
+nineties|n|anos 90|
+ninety-eight|num|noventa e oito|
+ninety-nine|num|noventa e nove|
+no|det/int|não; nenhum|"No way!" = não acredito!
+nonstop|adv|sem parar|
+noon|n|meio-dia|"at noon".
+normal|adj|normal|
+not|adv|não|"Not really" = na verdade não.
+nothing|pron|nada|Com verbo afirmativo: I did nothing / I didn't do anything.
+notice|v/n|perceber; aviso|Falso cognato: notícia = news.
+notify|v|notificar|
+novel|n|romance (livro)|Falso cognato: novela = soap opera.
+now|adv|agora|
+np|abbr|de nada, sem problema (no problem)|
+number|n|número|
+nurse|n|enfermeiro(a)|
+nvm|abbr|deixa pra lá (never mind)|
+o|int|zero (em telefone)|Em números de telefone, zero vira "oh".
+o'clock|adv|em ponto|"three o'clock" = três horas.
+oat|n|aveia|"oat milk" = leite de aveia.
+of|prep|de|
+off|adv|desligado; de folga|"day off", "turn off", "get off work".
+offer|n/v|oferta, proposta; oferecer|"job offer" = proposta de emprego.
+office|n|escritório|
+officially|adv|oficialmente|
+offline|adv|desconectado; fora da reunião|"Let's take this offline" = vamos tratar disso depois, em particular.
+often|adv|com frequência|O t costuma ser mudo: ÓF-en.
+oh|int|ah, oh|
+oh-one-two-three|num|zero-um-dois-três|Jeito de falar 0123 num telefone.
+okay|adj|ok|
+old|adj|velho; de idade|"How old are you?" = quantos anos você tem?
+omw|abbr|a caminho (on my way)|
+on|prep|em, sobre; ligado|on Monday, on the table, on the bus, on the weekend (EUA).
+once|adv|uma vez|"once a week" = uma vez por semana.
+one|num|um|"the one" = aquele/aquela.
+one-two-three-four|num|um-dois-três-quatro|
+onion|n|cebola|
+only|adv|só, apenas|
+open|v/adj|abrir; aberto|
+opinion|n|opinião|"In my opinion".
+opportunity|n|oportunidade|
+option|n|opção|
+or|conj|ou|
+order|n/v|pedido; pedir (comida), ordenar|"Are you ready to order?"
+ordered|v|pediu|Passado de order.
+original|adj|original|
+originally|adv|originalmente|"I'm originally from..." = sou natural de...
+other|adj|outro|
+our|pron|nosso(a)|
+out|adv|fora|"eat out" = comer fora; "out of office" = fora do escritório.
+outside|adv|fora, lá fora|
+over|prep/adv|sobre; acabado|"go over" = revisar. "It's over" = acabou.
+overrate|v|superestimar|"overrated" = superestimado.
+own|adj|próprio|"my own company" = minha própria empresa.
+p|abbr|p (p.m.)|"p.m." = depois do meio-dia.
+package|n|pacote, encomenda|
+page|n|página|
+painkiller|n|analgésico|
+paper|n|papel|
+parent|n|pai ou mãe|"parents" = pais. Parentes = relatives.
+park|n/v|parque; estacionar|
+part|n|parte|
+party|n|festa|
+pass|v|passar; aprovar|"pass the exam" = passar na prova.
+password|n|senha|
+past|prep/n|passado; depois de (horas)|"twenty past four" = quatro e vinte.
+pay|v|pagar|Passado: paid. "pay for" = pagar por.
+peace|n|paz|"peace and quiet" = paz e sossego.
+peanut|n|amendoim|
+pen|n|caneta|
+people|n|pessoas|Plural: people are (nunca "people is").
+percent|n|por cento|
+perfect|adj|perfeito|
+perhaps|adv|talvez|Mais formal que maybe.
+pharmacy|n|farmácia|EUA também: drugstore.
+phase|n|fase|
+phishing|n|phishing (golpe por e-mail/mensagem)|
+phone|n|telefone, celular|"on the phone" = no telefone.
+photography|n|fotografia|
+piano|n|piano|
+pick|v|escolher; pegar|"pick up" = buscar (alguém); "pick me up at 8".
+piece|n|pedaço|
+ping|v|mandar mensagem rápida|Trabalho: "I'll ping you" = te chamo no chat.
+pizza|n|pizza|
+place|n|lugar; casa (informal)|"our place" = nossa casa.
+plan|n/v|plano; planejar|
+plane|n|avião|
+planning|v|planejando|"I'm planning to..." = estou planejando...
+plastic|n|plástico|
+play|v|jogar, tocar, brincar|play soccer, play the guitar.
+playbook|n|manual de procedimentos|Segurança: "incident playbook".
+please|adv|por favor|
+point|n|ponto|"I see your point" = entendo seu ponto.
+policy|n|política, regra|Polícia = police.
+pose|v|representar (ameaça)|"pose a threat".
+possible|adj|possível|
+post|v/n|postar; post|
+postpone|v|adiar|
+prefer|v|preferir|"prefer A to B" (não "than").
+presentation|n|apresentação|
+press|v|apertar|
+pretend|v|fingir|Falso cognato! Pretender = intend / plan.
+pretty|adv/adj|bem, bastante; bonita|"pretty good" = bem bom.
+price|n|preço|
+prioritize|v|priorizar|
+probably|adv|provavelmente|
+problem|n|problema|"No problem".
+productive|adj|produtivo|
+project|n|projeto|
+promise|n/v|promessa; prometer|
+proposal|n|proposta|
+protect|v|proteger|
+proud|adj|orgulhoso|proud OF.
+pull|v|puxar|Push = empurrar.
+push|v|empurrar; adiar (prazo)|"push it to Monday" = empurrar para segunda.
+put|v|colocar|Passado: put. "put on hold" = colocar na espera.
+quarter|n|quarto; 25 centavos|"a quarter past five" = cinco e quinze.
+question|n|pergunta|"ask a question".
+quick|adj|rápido|
+quiet|adj|quieto, tranquilo|≠ quite (bastante).
+quit|v|pedir demissão; parar|"I quit" = me demito.
+quite|adv|bastante|≠ quiet.
+rain|n/v|chuva; chover|"rain check" = deixar para outra vez.
+raise|n/v|aumento; levantar|"ask for a raise" = pedir aumento; "raise a point".
+rare|adj|raro; malpassado|
+rarely|adv|raramente|
+rather|adv|preferivelmente|"I'd rather" = eu prefiro.
+rd|abbr|rd (terceiro: 3rd)|
+reach|v|alcançar, chegar a|"reach a consensus".
+reaction|n|reação|
+read|v|ler|Passado: read (pronuncia "red").
+reading|n|leitura|
+ready|adj|pronto|
+real|adj|real, verdadeiro|"For real" = sério.
+realistic|adj|realista|
+realize|v|perceber, dar-se conta|Falso cognato: realizar (fazer) = carry out / achieve.
+really|adv|muito; de verdade|"Really?" = sério?
+reason|n|razão, motivo|"You're right" (não "you have reason").
+receipt|n|recibo, nota fiscal|O p é mudo: ri-SÍT.
+recommend|v|recomendar|
+red|adj|vermelho|
+refill|n|refil|
+refund|n|reembolso|
+jordan|n|Jordan|Nome.

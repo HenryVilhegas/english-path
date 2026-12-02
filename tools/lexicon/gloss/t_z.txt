@@ -1,0 +1,211 @@
+table|n|mesa|
+taco|n|taco|
+take|v|pegar, levar, tomar|take the bus, take a shower, take time, take a break. Passado: took.
+taking|v|pegando, fazendo|
+talk|v|conversar, falar|talk TO someone, talk ABOUT something.
+tall|adj|alto (pessoa)|Prédio também: tall building.
+tbh|abbr|sinceramente (to be honest)|
+tea|n|chá|
+team|n|time, equipe|
+tech|n|tecnologia; técnico|
+technician|n|técnico|
+tell|v|dizer, contar|tell + pessoa: tell me. Passado: told.
+template|n|modelo|
+ten|num|dez|
+ten-minute|adj|de dez minutos|
+tenth|num|décimo|
+terrible|adj|terrível|
+test|n/v|teste; testar|
+testing|n|testes|
+texas|n|Texas|
+text|n/v|mensagem; mandar mensagem|"I'll text you" = te mando mensagem.
+than|conj|do que|"bigger than".
+thank|v|agradecer|"Thank you" / "Thanks".
+that|pron/conj|aquele, isso; que|
+that's|v|isso é (that is)|
+the|det|o, a, os, as|Não use com generalizações: I like coffee (não "the coffee").
+their|pron|deles, delas|≠ there / they're.
+them|pron|eles (objeto)|
+then|adv|então, depois|≠ than (do que).
+there|adv|lá; há|"there is/are" = há, tem.
+there's|v|há, tem (there is)|Em vez de "it has": There's a park near here.
+these|pron|estes, estas|
+they|pron|eles, elas|
+they're|v|eles são/estão (they are)|
+they've|v|eles têm (they have)|
+thing|n|coisa|"The thing is..." = o negócio é que...
+think|v|pensar, achar|th com a língua entre os dentes. Passado: thought.
+thirteen|num|treze|Tônica no fim: thir-TÍN.
+thirties|n|trinta e poucos; anos 30|"in my thirties".
+thirty|num|trinta|Tônica no começo: THIR-ty.
+this|pron|este, esta, isto|
+those|pron|aqueles, aquelas|
+though|adv/conj|mas, embora|No fim da frase = porém: It's fast, though.
+thought|v/n|pensou; pensamento|Passado de think.
+thousand|num|mil|
+threat|n|ameaça|"threat hunting".
+three|num|três|th + r: língua entre os dentes.
+through|prep|através; até (inclusive)|"Monday through Friday" = de segunda a sexta.
+ticket|n|ingresso, passagem, chamado|"parking ticket" = multa de estacionamento.
+tight|adj|apertado|"a bit tight" = meio apertado (prazo).
+time|n|tempo; vez; hora|"What time is it?" "three times" = três vezes.
+tip|n|gorjeta; dica|
+tired|adj|cansado|
+tl|abbr|tl (tl;dr: resumo)|
+to|prep|para, a|
+today|adv|hoje|
+together|adv|juntos|
+tomorrow|adv|amanhã|
+tonight|adv|hoje à noite|
+too|adv|também; demais|"too expensive" = caro demais.
+tool|n|ferramenta|
+top|n/adj|topo|
+totally|adv|totalmente|
+touch|n/v|contato; tocar|"keep in touch" = manter contato; "touch base" = alinhar.
+tough|adj|difícil, duro|Pronúncia: tâf.
+town|n|cidade (pequena)|
+track|n|trilho, caminho|"on track" = no prazo.
+traffic|n|trânsito|
+train|n/v|trem; treinar|
+training|n|treinamento|
+transfer|v|transferir|
+travel|v|viajar|
+tree|n|árvore|
+tried|v|tentou|Passado de try.
+trip|n|viagem|
+truck|n|caminhão, caminhonete|
+truth|n|verdade|
+try|v|tentar; experimentar|"try on" = provar (roupa).
+ttyl|abbr|falamos depois (talk to you later)|
+turn|v|virar|"turn left"; "turn on/off" = ligar/desligar.
+twelve|num|doze|
+twenties|n|vinte e poucos; anos 20|
+twenty|num|vinte|Nos EUA o t costuma sumir: TWÊ-ni.
+twenty-five|num|vinte e cinco|
+twenty-six|num|vinte e seis|
+twenty-ten|num|2010 (falado)|
+twice|adv|duas vezes|
+two|num|dois|
+typical|adj|típico|
+u|abbr|você (you)|Só em mensagem.
+ugh|int|argh, ai que droga|
+under|prep|sob, debaixo de|"Under no circumstances" = em hipótese alguma.
+understand|v|entender|Passado: understood.
+underwhelming|adj|decepcionante|
+unknown|adj|desconhecido|
+unless|conj|a menos que|
+unlikely|adj|improvável|
+unplug|v|desconectar da tomada|
+until|prep|até|
+up|adv|para cima|"What's up?" = e aí?
+update|n/v|atualização; atualizar|
+upset|adj|chateado|
+us|pron|nós (objeto)|
+use|v|usar|"used to" = costumava.
+used|adj|usado; acostumado|"be used to + -ing" = estar acostumado.
+user|n|usuário|
+usually|adv|geralmente|
+utility|n|conta de luz/água/gás|"utilities included" = contas incluídas.
+vacation|n|férias|EUA: vacation; Reino Unido: holiday.
+vague|adj|vago|
+valid|adj|válido|
+vendor|n|fornecedor|
+very|adv|muito|
+video|n|vídeo|
+visit|v|visitar|
+vital|adj|vital|
+volcano|n|vulcão|
+vowel|n|vogal|
+wait|v|esperar|wait FOR someone.
+wake|v|acordar|"wake up". Passado: woke.
+waking|v|acordando|
+walk|v/n|andar, caminhar; caminhada|Pronúncia: uók (l mudo). ≠ work (uârk).
+wallet|n|carteira|
+wanna|exp|quer, quero (want to)|Informal.
+want|v|querer|want + pessoa + to: I want you to come.
+wanted|v|queria|
+warn|v|avisar|
+wasn't|v|não era/estava (was not)|
+watch|v/n|assistir; relógio|Assistir TV = watch TV. Assist = ajudar.
+water|n|água|EUA: UÓ-rer.
+way|n|caminho; jeito|"No way!" = não acredito. "way cheaper" = muito mais barato.
+we|pron|nós|
+we'd|v|nós teríamos (we would)|
+we'll|v|nós vamos (we will)|"We'll see" = vamos ver.
+we're|v|nós somos/estamos (we are)|
+we've|v|nós temos (we have)|
+wear|v|vestir, usar (roupa)|Passado: wore.
+weather|n|tempo (clima)|"weather" ≠ "whether" (se).
+week|n|semana|
+weekday|n|dia útil|
+weekend|n|fim de semana|EUA: on the weekend.
+weird|adj|estranho|
+welcome|adj|bem-vindo|"You're welcome" = de nada.
+well|adv|bem|"as well" = também.
+weren't|v|não eram/estavam (were not)|
+wet|adj|molhado|
+whaddaya|exp|o que você (what do you)|Fala rápida.
+what|pron|o que, qual|
+what's|v|o que é (what is)|"What's up?" = e aí?
+whatcha|exp|o que você (what are you)|Fala rápida: Whatcha doing?
+when|adv|quando|
+where|adv|onde|
+where's|v|onde está/fica (where is)|
+which|pron|qual|
+while|conj|enquanto|
+who|pron|quem; que|
+who's|v|quem é (who is)|≠ whose (de quem).
+whole|adj|inteiro|
+whose|pron|de quem; cujo|
+why|adv|por que|"Why don't we...?" = que tal...?
+wife|n|esposa|
+will|v|(futuro) vai|Decisões na hora e previsões. Contraído: 'll.
+win|v|ganhar (competição)|Ganhar dinheiro = earn / make money.
+window|n|janela|
+wish|v|desejar, queria que|"I wish I had..." = queria ter...
+with|prep|com|
+within|prep|dentro de|
+without|prep|sem|
+woman|n|mulher|Plural: women (uí-men).
+won't|v|não vai (will not)|
+wonder|v|perguntar-se|"I was wondering if..." = pedido bem educado.
+word|n|palavra|
+work|v/n|trabalhar; trabalho|Incontável como trabalho: a lot of work. "It works" = funciona.
+working|v|trabalhando; funcionando|
+world|n|mundo|
+worldwide|adv|no mundo todo|
+worry|v|preocupar-se|"Don't worry".
+worse|adj|pior|"the worst" = o pior.
+worth|adj|que vale|"It's worth it" = vale a pena.
+would've|v|teria (would have)|
+wouldn't|v|não iria/faria (would not)|
+wow|int|uau|
+wrap|v|embrulhar|"wrap up" = encerrar.
+write|v|escrever|Passado: wrote. O w é mudo.
+writing|n|escrita|"put it in writing" = colocar por escrito.
+wrong|adj|errado|"wrong number" = número errado.
+ya|pron|você (you, informal)|"See ya!"
+yeah|int|é, sim|
+year|n|ano|
+yep|int|aham, sim|
+yes|int|sim|
+yesterday|adv|ontem|
+yet|adv|ainda; já (pergunta)|"not yet" = ainda não; "Have you finished yet?"
+yo|int|e aí|Gíria.
+you|pron|você, vocês|
+you'd|v|você iria / você tinha (you would / you had)|
+you'll|v|você vai (you will)|
+you're|v|você é/está (you are)|≠ your (seu).
+you've|v|você tem (you have)|
+young|adj|jovem|
+your|pron|seu, sua|≠ you're.
+yours|pron|seu, sua (sem substantivo)|"Is this yours?"
+yourself|pron|você mesmo|
+lit|adj|top, muito bom (gíria)|"The party was lit" = a festa foi top. Também passado de light (acender).
+should|v|deveria|Conselho: You should see a doctor. "should have" = devia ter.
+could|v|podia, conseguia; poderia|Pedido educado: Could you help me? Passado de can.
+would|v|(condicional) -ria|"I would go" = eu iria. "Would you like...?" = você gostaria...?
+might|v|talvez, pode ser que|"It might rain" = pode chover.
+most|det|a maioria; o mais|"most people" = a maioria das pessoas.
+iced|adj|gelado|"iced coffee" = café gelado.
+parking|n|estacionamento|"parking ticket" = multa de estacionamento.

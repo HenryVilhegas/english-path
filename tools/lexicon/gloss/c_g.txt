@@ -1,0 +1,170 @@
+cyber|adj|cibernético|
+cybersecurity|n|cibersegurança|
+dad|n|pai (informal)|
+dashboard|n|painel|
+data|n|dados|Pronúncia americana comum: DÉI-ra.
+database|n|banco de dados|
+day|n|dia|"day off" = dia de folga.
+dead|adj|morto; sem bateria|"My phone is dead" = meu celular descarregou.
+deadline|n|prazo|
+deal|n/v|acordo, negócio; lidar|"deal with" = lidar com. "No big deal" = nada demais.
+decide|v|decidir|
+decision|n|decisão|"make a decision" (EUA), não "take".
+deeply|adv|profundamente|
+defense|n|defesa|Britânico: defence.
+delay|n/v|atraso; atrasar, adiar|
+delete|v|apagar, excluir|
+delicious|adj|delicioso|
+deliver|v|entregar|
+depend|v|depender|depend ON (nunca "depend of").
+describe|v|descrever|
+desk|n|mesa de trabalho, escrivaninha|
+detail|n|detalhe|
+detect|v|detectar|
+developer|n|desenvolvedor|
+didn't|v|não (passado: did not)|Depois vem o verbo na forma base: didn't go (não "didn't went").
+difference|n|diferença|
+different|adj|diferente|different FROM.
+dinner|n|jantar|"have dinner".
+disagree|v|discordar|
+disappointment|n|decepção|
+disconnect|v|desconectar|
+discount|n|desconto|
+discuss|v|discutir (conversar sobre)|Sem "about": discuss the plan. Brigar = argue.
+dish|n|prato; louça|"do the dishes" = lavar a louça.
+distance|n|distância|"within walking distance" = dá para ir a pé.
+dizzy|adj|tonto|
+do|v|fazer; auxiliar de pergunta/negativa|do homework, do the dishes, do me a favor.
+doctor|n|médico|
+doesn't|v|não (he/she/it does not)|He doesn't (nunca "he don't").
+dog|n|cachorro|"walk the dog" = passear com o cachorro.
+doing|v|fazendo|"What are you doing?"
+dollar|n|dólar|
+domain|n|domínio|
+don't|v|não (do not)|"Don't worry" = não se preocupe.
+done|v|feito|Particípio de do. "I'm done" = terminei.
+door|n|porta|
+down|adv/prep|para baixo; fora do ar|"The internet is down" = a internet caiu.
+downtown|n/adv|centro da cidade|EUA.
+draw|v|desenhar|
+dream|n/v|sonho; sonhar|
+dress|n/v|vestido; vestir-se|
+dressing|n|molho de salada|
+drink|n/v|bebida; beber|"grab a drink" = tomar algo.
+drive|v|dirigir|Passado: drove.
+driving|v|dirigindo|
+drop|v|deixar cair; deixar (alguém)|"drop me off" = me deixar (de carro). "drop" (conexão) = cair.
+due|adj|previsto, com prazo|"due to" = devido a.
+dunno|exp|sei lá (don't know)|Só na fala/mensagem informal.
+each|det|cada|
+ear|n|orelha, ouvido|"play it by ear" = ver na hora.
+early|adj/adv|cedo|
+eat|v|comer|Passado: ate. "eat out" = comer fora.
+eight|num|oito|
+else|adv|mais, outro|"Anything else?" = mais alguma coisa?
+email|n/v|e-mail; mandar e-mail|
+embarrass|v|envergonhar|"embarrassed" = com vergonha. Grávida = pregnant!
+enable|v|ativar, habilitar|"enable MFA".
+end|n/v|fim; terminar|"end up" = acabar (fazendo).
+english|n|inglês|Sempre com maiúscula: English.
+enjoy|v|curtir, aproveitar|Depois vem -ing ou objeto: enjoy cooking. "Enjoy!" = aproveite.
+enough|adj/adv|suficiente|Depois do adjetivo: good enough.
+entirely|adv|inteiramente|
+even|adv|até, mesmo|"even though" = mesmo que.
+event|n|evento|
+eventually|adv|no fim, por fim|Falso cognato! "Eventualmente" = occasionally.
+ever|adv|já (alguma vez), nunca|"Have you ever...?" = você já...?
+every|det|todo, cada|every day = todo dia.
+everyone|pron|todo mundo|Verbo no singular: everyone is.
+everything|pron|tudo|
+evidence|n|evidência, provas|Incontável: some evidence.
+exactly|adv|exatamente|
+exam|n|prova, exame|"take an exam" = fazer uma prova.
+example|n|exemplo|
+excuse|n/v|desculpa; desculpar|"Excuse me" = com licença.
+exhaust|v|esgotar|"exhausted" = exausto.
+exit|n/v|saída; sair|
+expensive|adj|caro|
+explanation|n|explicação|
+expose|v|expor|
+extend|v|estender, prorrogar|
+extent|n|extensão, medida|"to some extent" = até certo ponto.
+extra|adj|extra|
+eye|n|olho|"get your eyes checked" = examinar a vista.
+face|n/v|rosto; enfrentar|
+fail|v|falhar; reprovar|
+fair|adj|justo|"Fair enough" = justo, faz sentido.
+family|n|família|
+fan|n|fã; ventilador|
+far|adv|longe|"How far is it?" = qual a distância?
+fast|adj/adv|rápido|
+favor|n|favor|"Can you do me a favor?" Britânico: favour.
+favorite|adj|favorito|Britânico: favourite.
+fear|n/v|medo; temer|
+feature|n|recurso, funcionalidade|
+feel|v|sentir(-se)|Passado: felt. "I feel tired".
+feeling|n|sentimento, sensação|
+fell|v|caiu|Passado de fall.
+felt|v|sentiu|Passado de feel.
+fence|n|cerca|"on the fence" = em cima do muro.
+few|det|poucos|"a few" = alguns.
+field|n|área, campo|"in the field" = na área (profissional).
+fierce|adj|feroz, acirrado|"fierce competition" = concorrência acirrada.
+fifteen|num|quinze|Tônica no fim: fif-TÍN (≠ FIF-ty).
+fifty|num|cinquenta|Tônica no começo: FIF-ty.
+figure|v/n|descobrir; número, figura|"figure out" = descobrir, entender.
+file|n/v|arquivo; registrar|
+fill|v|encher, preencher|"fill out a form" = preencher formulário; "fill in for" = substituir.
+find|v|encontrar, achar|Passado: found.
+fine|adj|bem, ok; multa (n)|"I'm fine" = estou bem.
+finish|v|terminar|Depois vem -ing: finish working.
+fire|v/n|demitir; fogo|"You're fired!" = você está demitido.
+firewall|n|firewall|
+first|adj/adv|primeiro|"first thing in the morning" = logo cedo.
+fish|n|peixe|
+fit|v|servir (tamanho), caber|"It doesn't fit" = não serviu.
+fitting|n|prova (roupa)|"fitting room" = provador.
+five|num|cinco|
+five-five-five|num|cinco-cinco-cinco|Prefixo usado nos números fictícios de filmes americanos.
+five-minute|adj|de cinco minutos|Como adjetivo fica no singular: a five-minute walk.
+fixed|adj|consertado; fixo|
+flavor|n|sabor|Britânico: flavour.
+flight|n|voo|
+floor|n|andar; chão|"This is my floor" = é meu andar.
+focus|v/n|focar; foco|focus ON.
+follow|v|seguir|"follow up" = dar seguimento.
+following|adj|seguinte|
+food|n|comida|
+for|prep|para; por; há (tempo)|"for five years" = há/por cinco anos (período).
+forever|adv|para sempre|
+forget|v|esquecer|Passado: forgot.
+form|n|formulário; forma|
+forty|num|quarenta|Sem u: forty (não "fourty").
+forward|adv|para frente|"look forward to + -ing" = estar ansioso por.
+four|num|quatro|
+fourth|num|quarto (ordinal)|
+freak|v|surtar|"freak out" = surtar.
+free|adj|livre; grátis|"I'm free on Friday" = estou livre.
+friday|n|sexta-feira|Dias da semana com maiúscula: Friday.
+friend|n|amigo(a)|
+from|prep|de (origem)|
+frugal|adj|econômico, poupador|Positivo. Negativo seria stingy (pão-duro).
+fry|n/v|batata frita; fritar|"fries" = batata frita (EUA).
+full|adj|cheio; completo|
+fun|n/adj|diversão; divertido|"fun" ≠ "funny" (engraçado).
+furious|adj|furioso|
+fyi|abbr|para sua informação|
+gain|v|ganhar (impulso, peso)|"gain momentum" = ganhar força.
+game|n|jogo|"watch the game" = ver o jogo.
+gas|n|gasolina (EUA); gás|"gas station" = posto de gasolina.
+get|v|conseguir, pegar, ficar, chegar|Verbo-coringa: get home (chegar), get tired (ficar), get a job (conseguir). Passado: got.
+ghost|v/n|sumir (sem responder); fantasma|Gíria: "She ghosted me".
+gimme|exp|me dá (give me)|Só na fala informal.
+give|v|dar|Passado: gave. "give up" = desistir.
+go|v|ir|Passado: went. "go home" (sem to).
+going|v|indo|"going to" = vai (futuro).
+gonna|exp|vou/vai (going to)|Só na fala/mensagem informal.
+good|adj|bom|Comparativo better, superlativo best. "good at" = bom em.
+gosh|int|nossa!|"Oh my gosh" = versão leve de "Oh my God".
+gotta|exp|tenho que (got to)|"I gotta go" = tenho que ir.
+grab|v|pegar, agarrar|Informal: "grab a coffee/lunch" = tomar um café, comer algo.

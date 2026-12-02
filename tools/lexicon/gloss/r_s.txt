@@ -1,0 +1,174 @@
+regret|v/n|arrepender-se; arrependimento|"regret + -ing": I regret leaving.
+relative|n|parente|Parentes = relatives (parents = pais).
+relaxed|adj|relaxado|
+remember|v|lembrar|
+remotely|adv|remotamente|"work remotely" = trabalhar remoto.
+rent|n/v|aluguel; alugar|
+repair|v|consertar|
+repeat|v|repetir|
+report|n/v|relatório; relatar|
+request|n/v|pedido; solicitar|
+reset|v|redefinir, resetar|
+respect|n/v|respeito; respeitar|
+response|n|resposta|"incident response" = resposta a incidentes.
+responsibility|n|responsabilidade|
+responsible|adj|responsável|responsible FOR.
+rest|n/v|descanso; descansar; resto|
+restart|v|reiniciar|
+restaurant|n|restaurante|
+restroom|n|banheiro (público)|
+result|n|resultado|
+return|v|devolver; voltar|"return this shirt" = devolver.
+review|n/v|revisão; revisar|
+revisit|v|rever, voltar a (um assunto)|
+rich|adj|rico|
+ride|n/v|carona; andar (de)|"Do you need a ride?" = precisa de carona?
+right|adj/n|certo; direita|"You're right" = você tem razão. "turn right".
+ring|v|tocar (telefone, sino)|
+rip-off|n|roubo (preço abusivo)|"That's a rip-off!"
+risk|n|risco|
+rocket|n|foguete|"It's not rocket science" = não é bicho de sete cabeças.
+role|n|cargo, papel|
+room|n|quarto, sala; espaço|
+roommate|n|colega de quarto/apartamento|
+router|n|roteador|EUA: RÁU-ter.
+row|n|fileira|"row twelve".
+rule|n|regra|
+run|v|correr; administrar; executar|"run into someone" = encontrar por acaso; "run out of" = ficar sem.
+running|v|correndo; rodando|
+rush|n|pressa|"No rush" = sem pressa.
+sail|v|navegar|"That ship has sailed" = essa oportunidade já passou.
+salad|n|salada|
+sale|n|venda; promoção|"on sale" = em promoção.
+same|adj|mesmo|"Same old, same old" = tudo na mesma.
+saudade|n|saudade|Não existe palavra exata em inglês: "I miss you", "longing".
+save|v|economizar; salvar|"save money".
+saw|v|viu|Passado de see.
+say|v|dizer|Diz algo: say something. Diz a alguém: tell someone.
+scare|v|assustar|"scared" = com medo.
+schedule|n|agenda, cronograma|"behind schedule" = atrasado.
+science|n|ciência|
+scope|n|escopo|
+screen|n|tela|
+seat|n|assento|
+sec|n|segundo (informal)|"Give me a sec" = me dá um segundo.
+second|n/adj|segundo|
+security|n|segurança|
+see|v|ver; entender|"I see" = entendi. Passado: saw.
+seem|v|parecer|
+send|v|enviar|Passado: sent.
+sense|n|sentido|"It makes sense" = faz sentido.
+sensible|adj|sensato|Falso cognato! Sensível = sensitive.
+serious|adj|sério|
+seriously|adv|sério? / seriamente|
+server|n|servidor; garçom|
+service|n|serviço|
+set|v|definir, configurar|"set up" = montar, marcar.
+setup|n|configuração, montagem|
+seven|num|sete|
+several|det|vários|
+shall|v|(sugestão formal)|"Shall we?" = vamos?
+share|v|compartilhar|
+sharp|adj|em ponto; afiado|"at five sharp" = às cinco em ponto.
+she|pron|ela|
+she'll|v|ela vai (she will)|
+she's|v|ela é/está; ela tem (she is / she has)|
+sheep|n|ovelha|i longo: xiip. "ship" (navio) tem i curto.
+ship|n|navio|i curto: xip.
+shirt|n|camisa|
+shoe|n|sapato, tênis|
+shoot|v|atirar; mandar (mensagem)|"Shoot me a message" = me manda mensagem.
+short|adj|curto; baixo|
+shoulda|exp|devia ter (should have)|Informal.
+show|n/v|programa, show; mostrar|
+shower|n|banho (chuveiro)|"take a shower".
+sibling|n|irmão ou irmã|
+side|n|lado|"on the side" = à parte (molho).
+similar|adj|parecido|similar TO.
+simple|adj|simples|
+since|prep/conj|desde; já que|Ponto de início: since 2020. Período usa for.
+sister|n|irmã|
+sit|v|sentar|
+site|n|site; local|
+situation|n|situação|
+six|num|seis|
+size|n|tamanho|
+skinny|adj|magro|
+skip|v|pular (etapa)|
+sky|n|céu|
+skydiving|n|paraquedismo|
+sleep|v/n|dormir; sono|Passado: slept.
+slight|adj|leve, pequeno|
+slim|adj|magro, esbelto|
+slowly|adv|devagar|
+small|adj|pequeno|"small talk" = conversa leve.
+smartphones|n|smartphones|
+smoke|v|fumar|
+snow|n|neve|
+so|adv/conj|então; tão|"so tired" = tão cansado. "so that" = para que.
+soccer|n|futebol|EUA: soccer; football = futebol americano.
+sofa|n|sofá|
+software|n|software|Incontável.
+solution|n|solução|
+solve|v|resolver|
+some|det|algum, alguns|Afirmação e oferta: Would you like some coffee?
+something|pron|alguma coisa|
+sometime|adv|algum dia|"Let's grab coffee sometime".
+sometimes|adv|às vezes|
+son|n|filho|
+song|n|música (canção)|
+soon|adv|logo|"as soon as" = assim que.
+sorry|adj|desculpe; sinto muito|"Sorry to hear that" = sinto muito.
+sound|v/n|parecer (pelo que ouviu); som|"Sounds good!" = fechado!
+space|n|espaço|
+speak|v|falar|"speak up" = falar mais alto.
+specialize|v|especializar-se|
+spend|v|gastar; passar (tempo)|Passado: spent.
+spider|n|aranha|
+split|v|dividir|"split the bill" = dividir a conta.
+st|abbr|st (primeiro: 1st)|
+start|v|começar|
+startup|n|startup|
+starve|v|morrer de fome|"I'm starving" = tô morrendo de fome.
+station|n|estação|
+stay|v|ficar|"stay home" / "stay in" = ficar em casa.
+steak|n|bife|
+steal|v|roubar|Passado: stole; particípio: stolen.
+still|adv|ainda|
+stingy|adj|pão-duro|
+stoke|v|empolgar|"stoked" = muito empolgado (gíria).
+stop|v|parar|"stop + -ing" = parar de fazer.
+store|n|loja|
+storm|n|tempestade|
+story|n|história|"Long story short" = resumindo.
+straight|adv|reto, direto|"Go straight" = siga reto.
+street|n|rua|
+stress|n|estresse|
+strong|adj|forte|
+strongly|adv|fortemente|"I'd strongly advise against it".
+structure|n|estrutura|
+student|n|estudante|
+studied|v|estudou|
+study|v/n|estudar; estudo|
+stuff|n|coisas|Informal e incontável: my stuff.
+substantial|adj|substancial|
+subtle|adj|sutil|O b é mudo: SÂ-tel.
+subway|n|metrô (EUA)|
+such|det|tão, tal|"such a mess" = tamanha bagunça.
+suck|v|ser ruim (gíria)|"That sucks" = que droga.
+sugar|n|açúcar|
+suggest|v|sugerir|
+suit|n/v|terno; combinar|"fit" = servir; "suit" = combinar com você.
+summer|n|verão|
+super|adv|super, muito|
+support|n/v|suporte; apoiar|
+supportive|adj|que apoia|
+supposed|adj|suposto|"supposed to" = deveria (combinado).
+sure|adj|certo|"Sure!" = claro! "make sure" = garantir.
+surprise|n/v|surpresa; surpreender|
+sus|adj|suspeito (gíria)|
+sushi|n|sushi|
+swamp|v|atolar|"swamped" = atolado de trabalho.
+sweat|v|suar|"Don't sweat it" = não esquenta.
+swim|v|nadar|
+system|n|sistema|

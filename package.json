@@ -1,0 +1,19 @@
+{
+  "name": "english-path",
+  "version": "3.0.0",
+  "private": true,
+  "description": "App de estudo de inglês (PT-BR → EN-US): trilha, histórias, conversa e dicionário. PWA estática, sem build.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test \"tests/unit/**/*.test.mjs\"",
+    "test:e2e": "node tests/e2e/run.mjs",
+    "test:a11y": "node tests/e2e/a11y.mjs",
+    "serve": "python3 -m http.server 8007 --directory app",
+    "content": "python3 tools/course/build.py && python3 tools/lexicon/build_lexicon.py && python3 tools/course/validate.py"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0",
+    "axe-core": "4.14.1"
+  }
+}

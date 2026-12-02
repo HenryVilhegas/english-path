@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Setup Node
+        uses: actions/setup-node@39370e3970a6d050c480ffad4ff0ed4d3fdee5af # v4.1.0
+        with:
+          node-version: 22
+          cache: npm
+      - name: Instalar dependências de teste
+        run: npm ci
+      - name: Validar conteúdo (frases, histórias, conversas, dicionário)
+        run: |
+          pip install --quiet wordfreq lemminflect cmudict
+          python3 tools/course/validate.py
+      - name: Testes unitários (lógica pura)
+        run: npm test
+      - name: Instalar Chromium do Playwright
+        run: npx playwright install --with-deps chromium
+      - name: Testes de ponta a ponta (celular e desktop)
+        run: npm run test:e2e
+      - name: Auditoria de acessibilidade (axe-core, WCAG 2.2 AA)
+        run: npm run test:a11y

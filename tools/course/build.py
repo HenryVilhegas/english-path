@@ -6,6 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from c import UNITS, EXTRA, STORIES
 import u_a1,u_a2,u_b1,u_b2,u_c1
 import x_a1,x_a2,x_b1,x_b2,x_c1
+from teach import TEACH
 SRC=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","..","app","data")
 LV_COLOR={"A1":"#58cc02","A2":"#1cb0f6","B1":"#ce82ff","B2":"#ff9600","C1":"#ff4b4b"}
 cache={}
@@ -41,10 +42,10 @@ for u in UNITS:
     mcq=[{"q":clean(q["question"]) if False else q["question"],"o":q["options"],"a":q["answer"],"e":q.get("explanation","")} for q in qs if isinstance(q["answer"],int)]
     assert sec in [s["title"] for s in load(f"{mod}-study.json")["sections"]], (mod,sec)
     out.append({"id":u["id"],"level":u["level"],"color":LV_COLOR[u["level"]],"title":u["title"],"intro":u["intro"],"tips":u["tips"],
-                "module":mod,"section":sec,"s":sents+extra,"pairs":u["pairs"]+ex["pairs"],"mcq":mcq,"story":STORIES.get(u["id"])})
+                "module":mod,"section":sec,"s":sents+extra,"pairs":u["pairs"]+ex["pairs"],"mcq":mcq,"story":STORIES.get(u["id"]),"teach":TEACH[u["id"]]})
     stats.append((u["id"],len(sents),len(extra),len(mcq)))
 assert set(STORIES)<= {u["id"] for u in UNITS}
-json.dump({"version":2,"units":out},open(os.path.join(SRC,"course.json"),"w",encoding="utf-8"),ensure_ascii=False,separators=(",",":"))
+json.dump({"version":3,"units":out},open(os.path.join(SRC,"course.json"),"w",encoding="utf-8"),ensure_ascii=False,separators=(",",":"))
 for s in stats: print(s)
 print("total sentences", sum(a+b for _,a,b,_ in stats), "mcq", sum(c for *_,c in stats))
 
